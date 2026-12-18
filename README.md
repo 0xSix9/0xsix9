@@ -61,14 +61,6 @@ I enjoy going beneath the surface: how the EVM executes code, how storage is lai
 
 </div>
 
-## Currently Exploring
-
-<div align="center">
-
-`Advanced Solidity` &nbsp;·&nbsp; `Yul` &nbsp;·&nbsp; `DeFi Security` &nbsp;·&nbsp; `EIPs & ERCs` &nbsp;·&nbsp; `Zero-Knowledge Proofs` &nbsp;·&nbsp; `MEV` &nbsp;·&nbsp; `Post-Quantum Cryptography`
-
-</div>
-
 ## GitHub Activity
 
 <div align="center">
