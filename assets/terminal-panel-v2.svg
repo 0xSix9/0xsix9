@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" shape-rendering="crispEdges">
+<style>text{font-family:"Courier New",ui-monospace,monospace}.blink{animation:blink .8s steps(1) infinite}@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}</style>
+<rect width="1200" height="250" fill="#021207"/><rect x="3" y="3" width="1194" height="244" fill="none" stroke="#00ff66" stroke-width="3" opacity=".55"/>
+<rect x="28" y="24" width="14" height="14" fill="#00ff66"/><rect x="52" y="24" width="14" height="14" fill="#00ff66" opacity=".55"/><rect x="76" y="24" width="14" height="14" fill="#00ff66" opacity=".28"/>
+<text x="104" y="38" fill="#00ff66" font-size="16" font-weight="700">ali@ethereum:~</text>
+<text x="42" y="86" fill="#00ff66" font-size="20" font-weight="900">&gt; whoami</text>
+<text x="42" y="116" fill="#d8ffe2" font-size="21">Ali Sultanalizadeh — Computer Engineering student</text>
+<text x="42" y="156" fill="#00ff66" font-size="20" font-weight="900">&gt; focus</text>
+<text x="42" y="186" fill="#8dffb0" font-size="20">Ethereum internals, Solidity, and DeFi security</text>
+<text x="42" y="226" fill="#d8ffe2" font-size="19">Currently strengthening JavaScript and Solidity.</text>
+<rect class="blink" x="590" y="207" width="14" height="24" fill="#00ff66"/>
+</svg>
