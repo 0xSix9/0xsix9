@@ -31,17 +31,6 @@ to DeFi architecture, protocol upgrades, and smart contract security.
 > My goal is not only to build contracts that work, but to understand why they work,
 > where they can break, and how to design them safely.
 
-## Featured Work
-
-| Project | What it explores |
-| --- | --- |
-| **[Ethereum Developer Concepts](https://github.com/0xSix9/Ethereum-Developer-Concepts)** | A structured developer roadmap covering EVM execution, ABI, storage, contract architecture, gas, RPC, Layer 2, and bridges |
-| **[Blockchain Concepts](https://github.com/0xSix9/Blockchain-Concepts)** | Foundations of cryptography, consensus, Ethereum execution, scaling, oracles, and decentralized storage |
-| **[Ethereum Block Structure](https://github.com/0xSix9/ethereum-block-structure)** | A visual, field-by-field guide to Ethereum block headers, bodies, withdrawals, blobs, and protocol changes |
-| **[ERC-3009 Gasless Deposit PoC](https://github.com/0xSix9/evvm-erc3009-gasless-deposit-poc)** | A Foundry proof of concept for authorized gasless deposits with replay protection, executor binding, expiry checks, and fee splitting |
-| **[Ethereum Hard Forks](https://github.com/0xSix9/ethereum-hard-forks)** | Ethereum upgrades from Frontier to upcoming forks, explained through their impact on smart contract developers |
-| **[Web3 Wallet Toolkit](https://github.com/0xSix9/web3-wallet-toolkit)** | A reusable EVM wallet integration toolkit built with Reown AppKit, Ethers v6, and Vite |
-
 ## Research Map
 
 ```text
