@@ -4,10 +4,6 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=760&lines=Building+secure+smart+contracts;Understanding+Ethereum+from+first+principles;Exploring+DeFi+architecture+%26+security" alt="Building secure smart contracts and understanding Ethereum from first principles" />
-
-<br />
-
 [![Medium](https://img.shields.io/badge/Medium-021207?style=for-the-badge&logo=medium&logoColor=00ff66)](https://medium.com/@0xsix9)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-021207?style=for-the-badge&logo=linkedin&logoColor=00ff66)](https://www.linkedin.com/in/ali-sultanalizadeh-74868038b/)
 [![X](https://img.shields.io/badge/X-021207?style=for-the-badge&logo=x&logoColor=00ff66)](https://x.com/xSix9x)
@@ -15,28 +11,12 @@
 [![Email](https://img.shields.io/badge/Email-021207?style=for-the-badge&logo=gmail&logoColor=00ff66)](mailto:0xsix9@gmail.com)
 
 <img src="./assets/about-header-v1.svg" alt="About me" width="100%" />
+<img src="./assets/terminal-panel-v1.svg" alt="Ali Sultanalizadeh, Smart Contract Developer focused on Ethereum, EVM internals, DeFi and security research" width="100%" />
+<img src="./assets/focus-cards-v2.svg" alt="Ethereum and EVM, Smart Contract Security, DeFi Architecture" width="100%" />
+<img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
+<img src="./assets/stack-header-v1.svg" alt="Tech stack" width="100%" />
 
-</div>
-
-```text
-> whoami
-Ali Sultanalizadeh — Smart Contract Developer
-
-> focus
-Ethereum · EVM Internals · DeFi Architecture · Smart Contract Security
-
-> mission
-Build contracts that work, understand where they can break,
-and design them safely from first principles.
-```
-
-<div align="center">
-  <img src="./assets/focus-cards-v1.svg" alt="Ethereum and EVM, Smart Contract Security, DeFi Architecture" width="100%" />
-  <img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
-  <img src="./assets/stack-header-v1.svg" alt="Tech stack" width="100%" />
-</div>
-
-<div align="center">
+<br />
 
 ![Solidity](https://img.shields.io/badge/Solidity-021207?style=for-the-badge&logo=solidity&logoColor=00ff66)
 ![Foundry](https://img.shields.io/badge/Foundry-021207?style=for-the-badge&logo=foundry&logoColor=00ff66)
@@ -51,7 +31,5 @@ and design them safely from first principles.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-021207?style=for-the-badge&logo=postgresql&logoColor=00ff66)
 ![HTML5](https://img.shields.io/badge/HTML5-021207?style=for-the-badge&logo=html5&logoColor=00ff66)
 ![CSS3](https://img.shields.io/badge/CSS3-021207?style=for-the-badge&logo=css3&logoColor=00ff66)
-
-<img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
 
 </div>
