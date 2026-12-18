@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/banner.svg?v=3" alt="Ali Sultanalizadeh — Smart Contract Developer, Ethereum, EVM and Security Research" width="100%" />
+<img src="./assets/banner.svg?v=4" alt="Ali Sultanalizadeh — Smart Contract Developer, Ethereum, EVM and Security Research" width="100%" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+secure+smart+contracts;Understanding+Ethereum+from+first+principles;Exploring+DeFi+architecture+%26+security" alt="Building secure smart contracts and understanding Ethereum from first principles" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=00FF66&center=true&vCenter=true&width=760&lines=Building+secure+smart+contracts;Understanding+Ethereum+from+first+principles;Exploring+DeFi+architecture+%26+security" alt="Building secure smart contracts and understanding Ethereum from first principles" />
 
 <br />
 
@@ -73,8 +73,8 @@ I enjoy going beneath the surface: how the EVM executes code, how storage is lai
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=0xSix9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="Ali Sultanalizadeh GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xSix9&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=0xSix9&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=021207&title_color=00ff66&icon_color=00ff66&text_color=d8ffe2" alt="Ali Sultanalizadeh GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xSix9&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=021207&title_color=00ff66&text_color=d8ffe2" alt="Most used languages" />
 
 </div>
 
