@@ -31,33 +31,6 @@ to DeFi architecture, protocol upgrades, and smart contract security.
 > My goal is not only to build contracts that work, but to understand why they work,
 > where they can break, and how to design them safely.
 
-## Research Map
-
-```text
-Ethereum Internals
-├── EVM Execution & Opcodes
-├── ABI & Contract Interaction
-├── Storage & Data Layout
-├── Transactions, Gas & Mempool
-├── Consensus & Block Structure
-└── Layer 2 & Cross-Chain Systems
-
-Smart Contract Security
-├── Access Control
-├── Reentrancy & External Calls
-├── Oracle Manipulation
-├── Flash Loan Attacks
-├── Signature & Replay Protection
-└── Bridge Security
-
-DeFi Systems
-├── Lending & Borrowing
-├── AMMs & Liquidity
-├── Stablecoins
-├── Liquidations
-└── Protocol Architecture
-```
-
 ## Tech Stack
 
 **Languages**
