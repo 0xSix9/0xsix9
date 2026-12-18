@@ -8,56 +8,50 @@
 
 <br />
 
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@0xsix9)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-sultanalizadeh-74868038b/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xSix9x)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/0xsix9/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:0xsix9@gmail.com)
+[![Medium](https://img.shields.io/badge/Medium-021207?style=for-the-badge&logo=medium&logoColor=00ff66)](https://medium.com/@0xsix9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-021207?style=for-the-badge&logo=linkedin&logoColor=00ff66)](https://www.linkedin.com/in/ali-sultanalizadeh-74868038b/)
+[![X](https://img.shields.io/badge/X-021207?style=for-the-badge&logo=x&logoColor=00ff66)](https://x.com/xSix9x)
+[![Instagram](https://img.shields.io/badge/Instagram-021207?style=for-the-badge&logo=instagram&logoColor=00ff66)](https://www.instagram.com/0xsix9/)
+[![Email](https://img.shields.io/badge/Email-021207?style=for-the-badge&logo=gmail&logoColor=00ff66)](mailto:0xsix9@gmail.com)
+
+<img src="./assets/about-header-v1.svg" alt="About me" width="100%" />
 
 </div>
 
-## About
+```text
+> whoami
+Ali Sultanalizadeh — Smart Contract Developer
 
-I am a **Smart Contract Developer** focused on **Ethereum, EVM internals, DeFi architecture, and smart contract security**.
+> focus
+Ethereum · EVM Internals · DeFi Architecture · Smart Contract Security
 
-I enjoy going beneath the surface: how the EVM executes code, how storage is laid out, how protocols are designed, where systems can break, and how to build them safely.
+> mission
+Build contracts that work, understand where they can break,
+and design them safely from first principles.
+```
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>◇ Ethereum &amp; EVM</h3>
-      <p>Execution, ABI, storage, gas, transactions, block structure, and protocol upgrades.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>⬡ Smart Contract Security</h3>
-      <p>Exploit patterns, access control, replay protection, secure design, and defensive testing.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>⬢ DeFi Architecture</h3>
-      <p>Lending, flash loans, oracles, bridges, liquidity, and protocol mechanisms.</p>
-    </td>
-  </tr>
-</table>
-
-> **My goal:** not only to build contracts that work, but to understand why they work, where they can break, and how to design them safely.
-
-## Tech Stack
+<div align="center">
+  <img src="./assets/focus-cards-v1.svg" alt="Ethereum and EVM, Smart Contract Security, DeFi Architecture" width="100%" />
+  <img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
+  <img src="./assets/stack-header-v1.svg" alt="Tech stack" width="100%" />
+</div>
 
 <div align="center">
 
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Foundry](https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logo=foundry&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethers&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Solidity](https://img.shields.io/badge/Solidity-021207?style=for-the-badge&logo=solidity&logoColor=00ff66)
+![Foundry](https://img.shields.io/badge/Foundry-021207?style=for-the-badge&logo=foundry&logoColor=00ff66)
+![Ethereum](https://img.shields.io/badge/Ethereum-021207?style=for-the-badge&logo=ethereum&logoColor=00ff66)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-021207?style=for-the-badge&logo=ethers&logoColor=00ff66)
+![TypeScript](https://img.shields.io/badge/TypeScript-021207?style=for-the-badge&logo=typescript&logoColor=00ff66)
+![JavaScript](https://img.shields.io/badge/JavaScript-021207?style=for-the-badge&logo=javascript&logoColor=00ff66)
 <br />
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-021207?style=for-the-badge&logo=react&logoColor=00ff66)
+![Next.js](https://img.shields.io/badge/Next.js-021207?style=for-the-badge&logo=nextdotjs&logoColor=00ff66)
+![Node.js](https://img.shields.io/badge/Node.js-021207?style=for-the-badge&logo=node.js&logoColor=00ff66)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-021207?style=for-the-badge&logo=postgresql&logoColor=00ff66)
+![HTML5](https://img.shields.io/badge/HTML5-021207?style=for-the-badge&logo=html5&logoColor=00ff66)
+![CSS3](https://img.shields.io/badge/CSS3-021207?style=for-the-badge&logo=css3&logoColor=00ff66)
+
+<img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
 
 </div>
-
