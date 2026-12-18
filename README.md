@@ -5,7 +5,7 @@
 <br />
 
 [![Medium](https://img.shields.io/badge/Medium-021207?style=for-the-badge&logo=medium&logoColor=00ff66)](https://medium.com/@0xsix9)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-021207?style=for-the-badge&logo=linkedin&logoColor=00ff66)](https://www.linkedin.com/in/ali-sultanalizadeh-74868038b/)
+[![LinkedIn](./assets/linkedin-badge.svg)](https://www.linkedin.com/in/ali-sultanalizadeh-74868038b/)
 [![X](https://img.shields.io/badge/X-021207?style=for-the-badge&logo=x&logoColor=00ff66)](https://x.com/xSix9x)
 [![Instagram](https://img.shields.io/badge/Instagram-021207?style=for-the-badge&logo=instagram&logoColor=00ff66)](https://www.instagram.com/0xsix9/)
 [![Email](https://img.shields.io/badge/Email-021207?style=for-the-badge&logo=gmail&logoColor=00ff66)](mailto:0xsix9@gmail.com)
