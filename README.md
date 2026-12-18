@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-blockchain-v8.svg" alt="Ali Sultanalizadeh — Smart Contract Developer, Ethereum, EVM and Security Research" width="100%" />
+<img src="./assets/pixel-blockchain-v9.svg" alt="Ali Sultanalizadeh — Smart Contract Developer, Ethereum, EVM and Security Research" width="100%" />
 
 <br />
 
