@@ -1,88 +1,83 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=190&section=header&text=Ali%20Sultanalizadeh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Ethereum%20%7C%20EVM%20%7C%20Smart%20Contract%20Security&descAlignY=58&descSize=17" alt="Ali Sultanalizadeh — Ethereum, EVM, Smart Contract Security" />
+<img src="./assets/banner.svg" alt="Ali Sultanalizadeh — Smart Contract Developer, Ethereum, EVM and Security Research" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Smart+Contract+Developer;Ethereum+%26+EVM+Researcher;DeFi+Architecture+%26+Security;Building+from+first+principles" alt="Smart Contract Developer, Ethereum and EVM Researcher" />
+<br />
 
-# Ali Sultanalizadeh
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+secure+smart+contracts;Understanding+Ethereum+from+first+principles;Exploring+DeFi+architecture+%26+security" alt="Building secure smart contracts and understanding Ethereum from first principles" />
 
-### Smart Contract Developer · Ethereum/EVM · Security Research
+<br />
 
-I study how Ethereum works beneath the surface — from EVM execution and storage layout
-to DeFi architecture, protocol upgrades, and smart contract security.
-
-[![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)](https://ethereum.org/)
-[![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)](https://soliditylang.org/)
-[![Foundry](https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logo=foundry&logoColor=white)](https://getfoundry.sh/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@0xsix9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-sultanalizadeh-74868038b/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xSix9x)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/0xsix9/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:0xsix9@gmail.com)
 
 </div>
 
----
+## About
 
-## Focus
+I am a **Smart Contract Developer** focused on **Ethereum, EVM internals, DeFi architecture, and smart contract security**.
 
-- **Smart contract development** with Solidity and Foundry
-- **Ethereum internals:** EVM execution, ABI, storage, gas, transactions, and block structure
-- **Smart contract security:** exploit patterns, access control, replay protection, and secure design
-- **DeFi architecture:** lending, flash loans, oracles, bridges, liquidity, and protocol mechanisms
-- **Protocol research:** EIPs, ERCs, Ethereum upgrades, Layer 2, cryptography, and privacy
+I enjoy going beneath the surface: how the EVM executes code, how storage is laid out, how protocols are designed, where systems can break, and how to build them safely.
 
-> My goal is not only to build contracts that work, but to understand why they work,
-> where they can break, and how to design them safely.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>◇ Ethereum &amp; EVM</h3>
+      <p>Execution, ABI, storage, gas, transactions, block structure, and protocol upgrades.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⬡ Smart Contract Security</h3>
+      <p>Exploit patterns, access control, replay protection, secure design, and defensive testing.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>⬢ DeFi Architecture</h3>
+      <p>Lending, flash loans, oracles, bridges, liquidity, and protocol mechanisms.</p>
+    </td>
+  </tr>
+</table>
+
+> **My goal:** not only to build contracts that work, but to understand why they work, where they can break, and how to design them safely.
 
 ## Tech Stack
 
-**Languages**
-
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Smart Contracts & Web3**
-
-![Foundry](https://img.shields.io/badge/Foundry-000000?style=flat-square&logo=foundry&logoColor=white)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=flat-square&logo=ethers&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-
-**Applications**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-
-## GitHub Activity
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0xSix9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="Ali Sultanalizadeh GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xSix9&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Most used languages" />
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![Foundry](https://img.shields.io/badge/Foundry-000000?style=for-the-badge&logo=foundry&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-2535A0?style=for-the-badge&logo=ethers&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<br />
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=node.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 </div>
 
 ## Currently Exploring
 
-- Advanced Solidity and Yul
-- DeFi protocol design and security
-- Ethereum EIPs and ERC standards
-- Zero-knowledge proofs and privacy technologies
-- MEV, consensus, and post-quantum cryptography
+<div align="center">
 
-## Connect
+`Advanced Solidity` &nbsp;·&nbsp; `Yul` &nbsp;·&nbsp; `DeFi Security` &nbsp;·&nbsp; `EIPs & ERCs` &nbsp;·&nbsp; `Zero-Knowledge Proofs` &nbsp;·&nbsp; `MEV` &nbsp;·&nbsp; `Post-Quantum Cryptography`
 
-[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@0xsix9)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-sultanalizadeh-74868038b/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/xSix9x)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/0xsix9/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:0xsix9@gmail.com)
+</div>
+
+## GitHub Activity
 
 <div align="center">
 
-**Building in public. Learning from first principles. Securing the systems we ship.**
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=0xSix9&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="Ali Sultanalizadeh GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xSix9&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" alt="Most used languages" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" alt="" />
+</div>
 
+<div align="center">
+  <img src="./assets/footer.svg" alt="Building in public, learning from first principles, securing the systems we ship" width="100%" />
 </div>

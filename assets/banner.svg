@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ali Sultanalizadeh</title>
+  <desc id="desc">Smart Contract Developer focused on Ethereum, EVM and security research</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset=".48" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#082f49"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset=".55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#38bdf8" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1010" cy="60" r="230" fill="url(#glow)" filter="url(#soft)"/>
+  <circle cx="120" cy="340" r="210" fill="#4f46e5" opacity=".18" filter="url(#soft)"/>
+
+  <g opacity=".9" transform="translate(902 64)">
+    <polygon points="105,0 190,145 105,195 20,145" fill="#e2e8f0" opacity=".92"/>
+    <polygon points="105,0 190,145 105,118" fill="#94a3b8"/>
+    <polygon points="105,0 105,118 20,145" fill="#cbd5e1"/>
+    <polygon points="105,214 190,164 105,292 20,164" fill="#e2e8f0" opacity=".82"/>
+    <polygon points="105,214 190,164 105,292" fill="#64748b" opacity=".9"/>
+    <polygon points="105,214 105,292 20,164" fill="#94a3b8" opacity=".9"/>
+    <animateTransform attributeName="transform" type="translate" values="902 64;902 52;902 64" dur="6s" repeatCount="indefinite"/>
+  </g>
+
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="72" y="82" fill="#7dd3fc" font-size="17" font-weight="700" letter-spacing="5">0xSix9</text>
+    <text x="70" y="154" fill="#f8fafc" font-size="58" font-weight="800" letter-spacing="-1.5">Ali Sultanalizadeh</text>
+    <text x="72" y="202" fill="url(#accent)" font-size="25" font-weight="700">Smart Contract Developer</text>
+    <text x="72" y="240" fill="#cbd5e1" font-size="20">Ethereum · EVM · Security Research</text>
+
+    <g font-size="15" font-weight="650">
+      <rect x="72" y="274" width="118" height="36" rx="18" fill="#0ea5e9" fill-opacity=".13" stroke="#38bdf8" stroke-opacity=".45"/>
+      <text x="131" y="297" text-anchor="middle" fill="#bae6fd">Solidity</text>
+      <rect x="204" y="274" width="118" height="36" rx="18" fill="#6366f1" fill-opacity=".14" stroke="#818cf8" stroke-opacity=".45"/>
+      <text x="263" y="297" text-anchor="middle" fill="#c7d2fe">Foundry</text>
+      <rect x="336" y="274" width="112" height="36" rx="18" fill="#22d3ee" fill-opacity=".11" stroke="#22d3ee" stroke-opacity=".42"/>
+      <text x="392" y="297" text-anchor="middle" fill="#a5f3fc">DeFi</text>
+      <rect x="462" y="274" width="132" height="36" rx="18" fill="#38bdf8" fill-opacity=".11" stroke="#38bdf8" stroke-opacity=".42"/>
+      <text x="528" y="297" text-anchor="middle" fill="#bae6fd">Security</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="358" rx="27" fill="none" stroke="#38bdf8" stroke-opacity=".22"/>
+</svg>
