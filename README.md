@@ -61,15 +61,6 @@ I enjoy going beneath the surface: how the EVM executes code, how storage is lai
 
 </div>
 
-## GitHub Activity
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=0xSix9&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=021207&title_color=00ff66&icon_color=00ff66&text_color=d8ffe2" alt="Ali Sultanalizadeh GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xSix9&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=021207&title_color=00ff66&text_color=d8ffe2" alt="Most used languages" />
-
-</div>
-
 <div align="center">
   <img src="./assets/footer.svg" alt="Building in public, learning from first principles, securing the systems we ship" width="100%" />
 </div>
