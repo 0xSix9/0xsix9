@@ -61,6 +61,3 @@ I enjoy going beneath the surface: how the EVM executes code, how storage is lai
 
 </div>
 
-<div align="center">
-  <img src="./assets/footer.svg" alt="Building in public, learning from first principles, securing the systems we ship" width="100%" />
-</div>
