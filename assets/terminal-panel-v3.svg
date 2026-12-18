@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215" shape-rendering="crispEdges">
+<style>text{font-family:"Courier New",ui-monospace,monospace}.blink{animation:blink .8s steps(1) infinite}@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}</style>
+<rect width="1200" height="215" fill="#021207"/><rect x="3" y="3" width="1194" height="209" fill="none" stroke="#00ff66" stroke-width="3" opacity=".55"/>
+
+
+<text x="42" y="51" fill="#00ff66" font-size="20" font-weight="900">&gt; whoami</text>
+<text x="42" y="81" fill="#d8ffe2" font-size="21">Ali Sultanalizadeh — Smart Contract Developer</text>
+<text x="42" y="121" fill="#00ff66" font-size="20" font-weight="900">&gt; focus</text>
+<text x="42" y="151" fill="#8dffb0" font-size="20">Ethereum · EVM Internals · DeFi · Security Research</text>
+<text x="42" y="191" fill="#d8ffe2" font-size="19">Build it. Break it safely. Design it better.</text>
+<rect class="blink" x="560" y="172" width="14" height="24" fill="#00ff66"/>
+</svg>

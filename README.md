@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/pixel-blockchain-v5.svg" alt="Ali Sultanalizadeh — Smart Contract Developer, Ethereum, EVM and Security Research" width="100%" />
+<img src="./assets/pixel-blockchain-v8.svg" alt="Ali Sultanalizadeh — Smart Contract Developer, Ethereum, EVM and Security Research" width="100%" />
 
 <br />
 
@@ -10,8 +10,8 @@
 [![Instagram](https://img.shields.io/badge/Instagram-021207?style=for-the-badge&logo=instagram&logoColor=00ff66)](https://www.instagram.com/0xsix9/)
 [![Email](https://img.shields.io/badge/Email-021207?style=for-the-badge&logo=gmail&logoColor=00ff66)](mailto:0xsix9@gmail.com)
 
-<img src="./assets/about-header-v1.svg" alt="About me" width="100%" />
-<img src="./assets/terminal-panel-v1.svg" alt="Ali Sultanalizadeh, Smart Contract Developer focused on Ethereum, EVM internals, DeFi and security research" width="100%" />
+<img src="./assets/about-header-v2.svg" alt="About me" width="100%" />
+<img src="./assets/terminal-panel-v3.svg" alt="Ali Sultanalizadeh, Smart Contract Developer focused on Ethereum, EVM internals, DeFi and security research" width="100%" />
 <img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
 <img src="./assets/stack-header-v1.svg" alt="Tech stack" width="100%" />
 
