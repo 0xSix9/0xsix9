@@ -24,9 +24,26 @@
 
 ![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,vite&theme=dark)
 
+<br />
+
+![Foundry](https://img.shields.io/badge/Foundry-021207?style=for-the-badge&logoColor=00ff66)
+![Hardhat](https://img.shields.io/badge/Hardhat-021207?style=for-the-badge&logoColor=00ff66)
+![Ethers.js](https://img.shields.io/badge/Ethers.js-021207?style=for-the-badge&logo=ethers&logoColor=00ff66)
+![viem](https://img.shields.io/badge/viem-021207?style=for-the-badge&logoColor=00ff66)
+![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-021207?style=for-the-badge&logo=openzeppelin&logoColor=00ff66)
+
+## Databases
+
+![Databases](https://skillicons.dev/icons?i=postgres&theme=dark)
+
 ## Tools
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman,npm&theme=dark)
+
+<br />
+
+![Remix](https://img.shields.io/badge/Remix-021207?style=for-the-badge&logoColor=00ff66)
+![Slither](https://img.shields.io/badge/Slither-021207?style=for-the-badge&logoColor=00ff66)
 
 <div align="center">
 
