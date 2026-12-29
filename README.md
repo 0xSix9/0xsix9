@@ -13,7 +13,6 @@
 
 - 🔐 Building toward **smart contract development**, then **smart contract security research**
 - ⛓️ Focused on **Ethereum / EVM**, DeFi architecture and protocol engineering
-- 🌱 Currently strengthening **JavaScript, Solidity and Foundry**
 - 📫 How to reach me **0xsix9@gmail.com**
 
 ## Languages
