@@ -30,8 +30,6 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=0xSix9&show_icons=true&theme=dark&bg_color=021207&title_color=00ff66&icon_color=00ff66&text_color=c9d1d9&border_color=00ff66)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=0xSix9&layout=compact&theme=dark&bg_color=021207&title_color=00ff66&text_color=c9d1d9&border_color=00ff66)
+![GitHub Streak](https://streak-stats.demolab.com/?user=0xSix9&theme=dark&background=021207&border=00ff66&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&sideLabels=c9d1d9&dates=c9d1d9)
 
 </div>
