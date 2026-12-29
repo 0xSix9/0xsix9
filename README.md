@@ -22,7 +22,7 @@
 
 ## Frameworks & Libraries
 
-![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs,vite&theme=dark)
+![Frameworks](https://skillicons.dev/icons?i=react,nextjs,nodejs&theme=dark)
 
 <br />
 
