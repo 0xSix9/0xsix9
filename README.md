@@ -40,8 +40,3 @@
 
 <p><img src="./assets/icons/remix.svg?v=3" width="48" height="48" alt="Remix" /> <img src="./assets/icons/slither.svg?v=3" width="48" height="48" alt="Slither" /></p>
 
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=0xSix9&theme=dark&background=021207&border=00ff66&ring=00ff66&fire=00ff66&currStreakLabel=00ff66&sideLabels=c9d1d9&dates=c9d1d9)
-
-</div>
