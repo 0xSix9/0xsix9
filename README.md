@@ -13,10 +13,19 @@
 
 <img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
 
-- 🔐 Building toward **smart contract development**, then **smart contract security research**
-- ⛓️ Focused on **Ethereum / EVM**, DeFi architecture and protocol engineering
-- 🌱 Currently strengthening **JavaScript, Solidity and Foundry**
-- 📫 How to reach me **0xsix9@gmail.com**
+## About Me
+
+Computer Engineering student interested in blockchain technology, Ethereum, and decentralized systems.
+
+Currently building my foundations in web development and working toward **Smart Contract Engineering**, with a long-term goal of specializing in **Blockchain Security Research**.
+
+## Interests
+
+- Ethereum & EVM Internals
+- Solidity & Smart Contract Development
+- DeFi Protocol Architecture
+- Smart Contract Security & Auditing
+- Blockchain Infrastructure & Client Security
 
 ## Languages
 
@@ -41,4 +50,3 @@
 <br />
 
 <p><img src="https://raw.githubusercontent.com/ethereum/remix-project/master/apps/remix-ide/src/assets/img/remix-logo-blue.png" width="48" height="48" alt="Remix" /> <img src="https://github.com/crytic.png" width="48" height="48" alt="Slither" /></p>
-
