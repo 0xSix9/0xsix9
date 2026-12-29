@@ -11,6 +11,8 @@
 
 </div>
 
+<img src="./assets/pixel-chain-divider-v1.svg" alt="Animated pixel blockchain" width="100%" />
+
 - 🔐 Building toward **smart contract development**, then **smart contract security research**
 - ⛓️ Focused on **Ethereum / EVM**, DeFi architecture and protocol engineering
 - 🌱 Currently strengthening **JavaScript, Solidity and Foundry**
