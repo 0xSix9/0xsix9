@@ -26,11 +26,7 @@
 
 <br />
 
-<img src="./assets/icons/foundry.svg" width="48" height="48" alt="Foundry" />
-<img src="./assets/icons/hardhat.svg" width="48" height="48" alt="Hardhat" />
-<img src="./assets/icons/ethers.svg" width="48" height="48" alt="Ethers.js" />
-<img src="./assets/icons/viem.svg" width="48" height="48" alt="viem" />
-<img src="./assets/icons/openzeppelin.svg" width="48" height="48" alt="OpenZeppelin" />
+<p><img src="./assets/icons/foundry.svg?v=3" width="48" height="48" alt="Foundry" /> <img src="./assets/icons/hardhat.svg?v=3" width="48" height="48" alt="Hardhat" /> <img src="./assets/icons/ethers.svg?v=3" width="48" height="48" alt="Ethers.js" /> <img src="./assets/icons/viem.svg?v=3" width="48" height="48" alt="viem" /> <img src="./assets/icons/openzeppelin.svg?v=3" width="48" height="48" alt="OpenZeppelin" /></p>
 
 ## Databases
 
@@ -42,8 +38,7 @@
 
 <br />
 
-<img src="./assets/icons/remix.svg" width="48" height="48" alt="Remix" />
-<img src="./assets/icons/slither.svg" width="48" height="48" alt="Slither" />
+<p><img src="./assets/icons/remix.svg?v=3" width="48" height="48" alt="Remix" /> <img src="./assets/icons/slither.svg?v=3" width="48" height="48" alt="Slither" /></p>
 
 <div align="center">
 
