@@ -38,5 +38,5 @@
 
 <br />
 
-<p><img src="https://github.com/ethereum.png" width="48" height="48" alt="Remix" /> <img src="https://github.com/crytic.png" width="48" height="48" alt="Slither" /></p>
+<p><img src="https://raw.githubusercontent.com/ethereum/remix-project/master/apps/remix-ide/src/assets/img/remix-logo-blue.png" width="48" height="48" alt="Remix" /> <img src="https://github.com/crytic.png" width="48" height="48" alt="Slither" /></p>
 
