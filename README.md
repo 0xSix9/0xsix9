@@ -26,7 +26,7 @@
 
 <br />
 
-<p><img src="./assets/icons/foundry.svg?v=3" width="48" height="48" alt="Foundry" /> <img src="./assets/icons/hardhat.svg?v=3" width="48" height="48" alt="Hardhat" /> <img src="./assets/icons/ethers.svg?v=3" width="48" height="48" alt="Ethers.js" /> <img src="./assets/icons/viem.svg?v=3" width="48" height="48" alt="viem" /> <img src="./assets/icons/openzeppelin.svg?v=3" width="48" height="48" alt="OpenZeppelin" /></p>
+<p><img src="https://github.com/foundry-rs.png" width="48" height="48" alt="Foundry" /> <img src="https://github.com/NomicFoundation.png" width="48" height="48" alt="Hardhat" /> <img src="https://github.com/ethers-io.png" width="48" height="48" alt="Ethers.js" /> <img src="https://github.com/wevm.png" width="48" height="48" alt="viem" /> <img src="https://github.com/OpenZeppelin.png" width="48" height="48" alt="OpenZeppelin" /></p>
 
 ## Databases
 
@@ -38,5 +38,5 @@
 
 <br />
 
-<p><img src="./assets/icons/remix.svg?v=3" width="48" height="48" alt="Remix" /> <img src="./assets/icons/slither.svg?v=3" width="48" height="48" alt="Slither" /></p>
+<p><img src="https://github.com/ethereum.png" width="48" height="48" alt="Remix" /> <img src="https://github.com/crytic.png" width="48" height="48" alt="Slither" /></p>
 
