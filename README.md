@@ -20,7 +20,7 @@
 
 ## Languages
 
-![Languages](https://skillicons.dev/icons?i=solidity,js,ts,html,css&theme=dark)
+![Languages](https://skillicons.dev/icons?i=solidity,rust,js,ts,html,css&theme=dark)
 
 ## Frameworks & Libraries
 
