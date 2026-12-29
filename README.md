@@ -13,6 +13,7 @@
 
 - 🔐 Building toward **smart contract development**, then **smart contract security research**
 - ⛓️ Focused on **Ethereum / EVM**, DeFi architecture and protocol engineering
+- 🌱 Currently strengthening **JavaScript, Solidity and Foundry**
 - 📫 How to reach me **0xsix9@gmail.com**
 
 ## Languages
@@ -25,11 +26,11 @@
 
 <br />
 
-![Foundry](https://img.shields.io/badge/Foundry-021207?style=for-the-badge&logoColor=00ff66)
-![Hardhat](https://img.shields.io/badge/Hardhat-021207?style=for-the-badge&logoColor=00ff66)
-![Ethers.js](https://img.shields.io/badge/Ethers.js-021207?style=for-the-badge&logo=ethers&logoColor=00ff66)
-![viem](https://img.shields.io/badge/viem-021207?style=for-the-badge&logoColor=00ff66)
-![OpenZeppelin](https://img.shields.io/badge/OpenZeppelin-021207?style=for-the-badge&logo=openzeppelin&logoColor=00ff66)
+<img src="./assets/icons/foundry.svg" width="48" height="48" alt="Foundry" />
+<img src="./assets/icons/hardhat.svg" width="48" height="48" alt="Hardhat" />
+<img src="https://cdn.simpleicons.org/ethers/00ff66" width="48" height="48" alt="Ethers.js" />
+<img src="./assets/icons/viem.svg" width="48" height="48" alt="viem" />
+<img src="https://cdn.simpleicons.org/openzeppelin/00ff66" width="48" height="48" alt="OpenZeppelin" />
 
 ## Databases
 
@@ -41,8 +42,8 @@
 
 <br />
 
-![Remix](https://img.shields.io/badge/Remix-021207?style=for-the-badge&logoColor=00ff66)
-![Slither](https://img.shields.io/badge/Slither-021207?style=for-the-badge&logoColor=00ff66)
+<img src="./assets/icons/remix.svg" width="48" height="48" alt="Remix" />
+<img src="./assets/icons/slither.svg" width="48" height="48" alt="Slither" />
 
 <div align="center">
 
