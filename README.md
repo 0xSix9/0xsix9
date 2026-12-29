@@ -28,9 +28,9 @@
 
 <img src="./assets/icons/foundry.svg" width="48" height="48" alt="Foundry" />
 <img src="./assets/icons/hardhat.svg" width="48" height="48" alt="Hardhat" />
-<img src="https://cdn.simpleicons.org/ethers/00ff66" width="48" height="48" alt="Ethers.js" />
+<img src="./assets/icons/ethers.svg" width="48" height="48" alt="Ethers.js" />
 <img src="./assets/icons/viem.svg" width="48" height="48" alt="viem" />
-<img src="https://cdn.simpleicons.org/openzeppelin/00ff66" width="48" height="48" alt="OpenZeppelin" />
+<img src="./assets/icons/openzeppelin.svg" width="48" height="48" alt="OpenZeppelin" />
 
 ## Databases
 
