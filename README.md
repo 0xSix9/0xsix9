@@ -34,7 +34,7 @@
 
 ## Tools
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux,docker,postman,npm&theme=dark)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,docker,postman,npm&theme=dark)
 
 <br />
 
